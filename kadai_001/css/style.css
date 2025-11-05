@@ -1,0 +1,194 @@
+/* PC、スマホ共通スタイル */
+* {
+  box-sizing: border-box;
+}
+
+p {
+  margin: 0;
+}
+
+body {
+  padding: 0px;
+  margin: 0px;
+  font-family: "Noto Sans JP", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  background-color: #ffffff;
+}
+
+/* ヘッダー */
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 960px;
+  margin: 20px auto;
+}
+
+.header-inner a{
+  color: #000000;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* ホーム */
+h1 {
+  font-size: 34px;
+  font-weight: bold;
+  color: #000000;
+  border: solid 1px #000000;
+  padding: 0px 20px;
+  margin: 0 0 0 20px;  
+}
+
+/* ナビゲーションのレイアウト */
+#nav-pc ul {
+  display: flex;
+  padding-left: 0;
+}
+
+#nav-pc li {
+  list-style: none;
+  margin: 0 20px;
+}
+
+/* ナビゲーションのリンクの装飾設定 */
+#nav-pc a {
+  font-size: 34px;
+}
+
+/* メインビジュアル */
+.main-visual > img {
+ width: 100%;
+ height: auto;
+}
+
+.index-h2 {
+  font-size: 34px;
+  font-weight: bold;
+  text-align: center;
+  margin: 0;
+  padding: 60px 0 40px;
+}
+
+p , li {
+  font-size: 18px;
+}
+
+/* Aboutセクション */
+.about-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  max-width: 960px;
+  margin: 20px auto;
+  padding: 10px;
+}
+
+/* 画像 */
+.about-inner img {
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+}
+
+/* プロフィール */
+.content {
+  margin: 0 auto;
+}
+.content > h3 {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* Worksセクション */
+.works-inner {
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  max-width: 960px;
+}
+
+/* Worksの画像と説明文 */
+.item {
+  margin: 0 10px;
+  padding-bottom: 60px;
+  width: 25%;
+}
+
+.works-photo {
+  width: 100%;
+  height: auto;
+}
+
+/* フッター */
+footer p {
+  font-size: 18px;
+  text-align: center;
+  padding-bottom: 40px;
+}
+
+/* 画面幅が767px以下のとき */
+@media screen and (max-width: 767px) {
+  /* スマートフォン用のスタイルを指定する */
+  /* ヘッダー */
+.header-inner {
+  margin: 20px 0;
+ }
+
+
+ /* ホーム */
+ h1 {
+  font-size: 28px;
+ }
+
+ /* ナビゲーションのレイアウト */
+ #nav-pc li {
+  margin: 0 10px;
+ }
+
+
+ /* ナビゲーションのリンクの装飾設定 */
+ #nav-pc a {
+  font-size: 20px;
+ }
+
+ /* メインビジュアル */
+ .index-h2 {
+  font-size: 28px;
+ }
+
+ /* 画像 */
+ .about-inner {
+    display: block;
+ }
+
+ .about-inner img {
+    margin: 0 auto; 
+    display: block;
+ } 
+
+ /* プロフィール */
+ .content {
+   padding: 0 20px;
+ }
+
+ /* Worksセクション */
+ .works-inner {
+   display: block;
+ }
+
+ /* Worksの画像と説明文 */
+ .item {
+   width:  100%;
+   text-align: center;
+ }
+
+ /* フッター */
+ footer p {
+  padding-bottom: 30px;
+ }
+
+}
